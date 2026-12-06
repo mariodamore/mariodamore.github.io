@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>{{ page.title }} - {{ site.title }}</title>
+   <link rel="stylesheet" type="text/css" href="/css/style.css" >
+</head>
+<body>
+
+<div class="container">
+<header class="masthead">
+   <h3 class="masthead-title">
+     <a href="/">{{ site.title }}</a>
+     <small>
+        &nbsp;&nbsp;&nbsp;<a href="/projects/">Projects</a>
+     </small>
+     <small>
+       &nbsp;&nbsp;&nbsp;<a href="/publications/">Publications</a>
+     </small>
+     <small>
+       &nbsp;&nbsp;&nbsp;<a href="/cv/">CV</a>
+     </small>
+     <small>
+       &nbsp;&nbsp;&nbsp;<a href="https://github.com/mariodamore">GitHub</a>
+     </small>
+   </h3>
+</header>
+
+<div id="content">
+  {{ content }}
+</div>
+
+</div><!-- .container -->
+</body>
+</html>
