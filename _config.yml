@@ -1,0 +1,14 @@
+title: Mario D'Amore
+description: >-
+  Planetary science, spectral data and small tools for space instrument data.
+url: "https://mariodamore.github.io"
+
+theme: minima
+
+exclude:
+  - tags
+  - README.md
+
+minima:
+  # social links shown in the footer
+  github_username: mariodamore
