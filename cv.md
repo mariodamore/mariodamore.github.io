@@ -14,15 +14,42 @@ Remote sensing of planetary surfaces, visible and thermal infrared
 spectroscopy, and software tools for planetary instrument data
 (MESSENGER/MASCS-VIRS, BepiColombo/MERTIS).
 
-## Positions
+## Experience
 
-- Research fellow, German Aerospace Center (DLR), Institute of Space Research,
-  Planetary Laboratories department
-  <!-- TODO: add role, institute history, and dates -->
+### German Aerospace Center (DLR)
+
+Scientific Staff, Apr 2021 - Present (full-time)
+
+<!-- Earlier DLR positions are listed on LinkedIn but were not exported. -->
+
+### INAF-IFSI
+
+Data Archive Manager for the PFS-MEX experiment, Jul 2006 - Aug 2008
+
+Managed the data archive and the PSA/PDA validation towards ESA for the PFS
+experiment onboard ESA's Mars Express mission.
 
 ## Education
 
-<!-- TODO: add degrees, institutions and years -->
+### Ph.D., Aerospace, Aeronautical and Astronautical Engineering
+
+Università degli Studi di Napoli Federico II, 2004 - Dec 2007
+
+Doctoral thesis: "Planetary atmospheric parameter characterization by mean
+PFS-MEX experiment measurements" - research focused on Mars atmosphere
+dynamics.
+
+### Master in Physics, Astrophysics
+
+Università degli Studi di Napoli Federico II, 1996 - 2004
+
+Master thesis: "Mars surface mineralogical composition: infrared spectra
+analysis techniques development".
+
+### Liceo Scientifico
+
+Secondary school, Physics, 1991 - 1996. Advanced program in mathematics,
+physics and informatics.
 
 ## Selected publications
 
@@ -39,6 +66,11 @@ A complete list is on the [Publications](/publications/) page.
 - Mercury's hollows: Constraints on formation and composition from the
   analysis of the MESSENGER, *Journal of Geophysical Research: Planets* (2013)
 
+## Projects
+
+- MERTIS (Mar 2003 - Present)
+- Planetary Emissivity Laboratory (May 2006 - Present)
+
 ## Tools and software
 
 - [healpyxel](https://github.com/mariodamore/healpyxel) - efficient data
@@ -51,6 +83,12 @@ A complete list is on the [Publications](/publications/) page.
   small VICAR format reader in Docker
 
 See [Projects](/projects/) for the full list.
+
+## Languages
+
+- Italian: native or bilingual proficiency
+- English: professional working proficiency
+- German: professional working proficiency
 
 ## Contact
 
