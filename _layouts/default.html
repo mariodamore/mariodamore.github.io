@@ -5,12 +5,23 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>{{ page.title }} - {{ site.title }}</title>
    <link rel="stylesheet" type="text/css" href="/css/style.css" >
+   <script>
+     // Apply the saved theme before first paint to avoid a flash.
+     (function () {
+       var theme = localStorage.getItem('theme');
+       if (theme === 'dark' || theme === 'light') {
+         document.documentElement.setAttribute('data-theme', theme);
+       }
+     })();
+   </script>
 </head>
 <body>
 
 <div class="container">
 <header class="masthead">
    <h3 class="masthead-title">
+     <button id="theme-switch" class="theme-switch" type="button"
+             aria-label="Change color theme">◐ Auto</button>
      <a href="/">{{ site.title }}</a>
      <small>
         &nbsp;&nbsp;&nbsp;<a href="/projects/">Projects</a>
@@ -32,5 +43,36 @@
 </div>
 
 </div><!-- .container -->
+
+<script>
+  // Cycle the theme: auto -> light -> dark -> auto, persisting the choice.
+  (function () {
+    var button = document.getElementById('theme-switch');
+    var labels = { auto: '◐ Auto', light: '☀ Light', dark: '☾ Dark' };
+
+    function current() {
+      var theme = localStorage.getItem('theme');
+      return (theme === 'light' || theme === 'dark') ? theme : 'auto';
+    }
+
+    function show() {
+      button.textContent = labels[current()];
+    }
+
+    button.addEventListener('click', function () {
+      var next = { auto: 'light', light: 'dark', dark: 'auto' }[current()];
+      if (next === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', next);
+        document.documentElement.setAttribute('data-theme', next);
+      }
+      show();
+    });
+
+    show();
+  })();
+</script>
 </body>
 </html>

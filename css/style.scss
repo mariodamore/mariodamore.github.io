@@ -7,6 +7,9 @@
 
 ///////////////////////////////////////
 // css theme variables / settings
+//
+// Light values on :root; dark values via [data-theme="dark"], or
+// the system preference when the theme is set to auto.
 
 
 $font-family:       "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -14,29 +17,71 @@ $font-family:       "Helvetica Neue", Helvetica, Arial, sans-serif;
 $code-font-family:  Menlo, Monaco, "Courier New", monospace;
 
 
-$masthead-color:         #505050;
-$masthead-small-color:   #C0C0C0;
+:root {
+  color-scheme: light;
 
-$post-title-color:       #303030;
-$post-date-color:        #9a9a9a;
+  --masthead-color:         #505050;
+  --masthead-small-color:   #c0c0c0;
 
+  --post-title-color:       #303030;
+  --post-date-color:        #9a9a9a;
 
-$body-color:            #515151;
-$body-background-color: #fff;
+  --body-color:            #515151;
+  --body-background-color: #fff;
 
-$link-color:            #268bd2;
+  --link-color:            #268bd2;
 
-$headings-color:        #313131;    // h1,h2,h3,h4,h5,h6
+  --headings-color:        #313131;    // h1,h2,h3,h4,h5,h6
 
-$strong-color:          #303030;    // strong
+  --strong-color:          #303030;    // strong
 
-$pre-background-color:  #f9f9f9;    // pre
+  --pre-background-color:  #f9f9f9;    // pre
 
-$blockquote-color:        #7a7a7a;  // blockquote
-$blockquote-border-color: #e5e5e5;
+  --blockquote-color:        #7a7a7a;  // blockquote
+  --blockquote-border-color: #e5e5e5;
 
-$table-border-color:         #e5e5e5;
-$table-odd-background-color: #f9f9f9;
+  --table-border-color:         #e5e5e5;
+  --table-odd-background-color: #f9f9f9;
+}
+
+@mixin dark-theme {
+  color-scheme: dark;
+
+  --masthead-color:         #b0b0b0;
+  --masthead-small-color:   #6a6a6a;
+
+  --post-title-color:       #e6e6e6;
+  --post-date-color:        #8a8a8a;
+
+  --body-color:            #c9c9c9;
+  --body-background-color: #181818;
+
+  --link-color:            #4da3e0;
+
+  --headings-color:        #e6e6e6;
+
+  --strong-color:          #e6e6e6;
+
+  --pre-background-color:  #222222;
+
+  --blockquote-color:        #9a9a9a;
+  --blockquote-border-color: #333333;
+
+  --table-border-color:         #333333;
+  --table-odd-background-color: #202020;
+}
+
+// explicit dark theme
+[data-theme="dark"] {
+  @include dark-theme;
+}
+
+// auto theme: follow the system preference
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-theme;
+  }
+}
 
 
 
@@ -49,15 +94,15 @@ html {
 }
 
 body {
-  color:            $body-color;
-  background-color: $body-background-color;
+  color:            var(--body-color);
+  background-color: var(--body-background-color);
 }
 
 //////////////
 // Links
 
 a {
-  color:           $link-color;
+  color:           var(--link-color);
   text-decoration: none;
 
   strong {
@@ -78,7 +123,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom:  .5rem;
   font-weight:    bold;
   line-height:    1.25;
-  color:          $headings-color;
+  color:          var(--headings-color);
   text-rendering: optimizeLegibility;
 }
 h1 {
@@ -106,7 +151,7 @@ p {
 }
 
 strong {
-  color: $strong-color;
+  color: var(--strong-color);
 }
 
 
@@ -144,7 +189,7 @@ pre {
   padding: 1rem;
   font-size: .8rem;
   line-height: 1.4;
-  background-color: $pre-background-color;
+  background-color: var(--pre-background-color);
 
   code {
     padding: 0;
@@ -161,8 +206,8 @@ pre {
 blockquote {
   padding: .5rem 1rem;
   margin: .8rem 0;
-  color: $blockquote-color;
-  border-left: .25rem solid $blockquote-border-color;
+  color: var(--blockquote-color);
+  border-left: .25rem solid var(--blockquote-border-color);
 
   p:last-child {
     margin-bottom: 0;
@@ -184,18 +229,18 @@ img {
 table {
   margin-bottom: 1rem;
   width: 100%;
-  border: 1px solid $table-border-color;
+  border: 1px solid var(--table-border-color);
   border-collapse: collapse;
 
   td,
   th {
    padding: .25rem .5rem;
-   border: 1px solid $table-border-color;
+   border: 1px solid var(--table-border-color);
   }
 
   tr:nth-child(odd) td,
   tr:nth-child(odd) th {
-    background-color: $table-odd-background-color;
+    background-color: var(--table-odd-background-color);
   }
 }
 
@@ -224,14 +269,14 @@ table {
  .masthead-title {
     margin-top: 0;
     margin-bottom: 0;
-    color: $masthead-color;
+    color: var(--masthead-color);
   
     a {
-      color: $masthead-color;
+      color: var(--masthead-color);
     }
     
     small {
-      color: $masthead-small-color;
+      color: var(--masthead-small-color);
       font-size: 75%;
       font-weight: 400;
       letter-spacing: 0;
@@ -261,9 +306,36 @@ table {
 
 .post-title,
 .post-title a {
-  color: $post-title-color;
+  color: var(--post-title-color);
 }
 
 .post-date {
-  color: $post-date-color;  
+  color: var(--post-date-color);  
 }
+
+
+/////////////////////////////
+// Theme switch
+
+.theme-switch {
+  float:       right;
+  margin-left: 1rem;
+  padding:     .15rem .6rem;
+  font-size:   .7rem;
+  font-family: $font-family;
+  color:       var(--masthead-color);
+  background:  transparent;
+  border:      1px solid var(--blockquote-border-color);
+  border-radius: 4px;
+  cursor:      pointer;
+  line-height: 1.4;
+  letter-spacing: .05em;
+
+  &:hover,
+  &:focus {
+    color:            var(--link-color);
+    border-color:     var(--link-color);
+    text-decoration:  none;
+  }
+}
+
