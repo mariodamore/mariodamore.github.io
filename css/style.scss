@@ -492,3 +492,28 @@ table {
     margin-top: 1rem;
   }
 }
+
+
+///////////////////////////
+// Sparkline
+
+.pub-sparkline-row {
+  margin:      -.5rem 0 1.5rem;
+  font-size:   .85rem;
+  color:       var(--blockquote-color);
+}
+
+.sparkline {
+  letter-spacing: 1px;
+  font-family:    monospace;
+  font-size:      1.1em;
+  line-height:    1;
+  color:          var(--link-color);
+  vertical-align: baseline;
+}
+
+.sparkline-legend {
+  margin-left: .6rem;
+  font-size:   .8rem;
+  color:       var(--post-date-color);
+}

@@ -7,6 +7,36 @@ permalink: /publications/
 {% assign pubs = site.data.publications %}
 {% assign total = pubs | size %}
 {% assign years = pubs | map: "year" | uniq | sort | reverse %}
+{% assign years_asc = years | reverse %}
+
+{%- comment -%} Build-time sparkline: yearly counts, oldest to newest,
+normalized to the 0-7 index scale of Unicode block bars. {%- endcomment -%}
+{% assign min_count = 999999 %}
+{% assign max_count = 0 %}
+{% for year in years_asc %}
+{% assign year_pubs = pubs | where: "year", year %}
+{% assign n = year_pubs | size %}
+{% if n < min_count %}{% assign min_count = n %}{% endif %}
+{% if n > max_count %}{% assign max_count = n %}{% endif %}
+{% endfor %}
+{% capture bars %}
+{%- for year in years_asc -%}
+{%- assign year_pubs = pubs | where: "year", year -%}
+{%- assign n = year_pubs | size -%}
+{%- if max_count == min_count -%}
+{%- assign idx = 7 -%}
+{%- else -%}
+{%- comment -%} round(norm/span*7) with integer math {%- endcomment -%}
+{%- assign span = max_count | minus: min_count -%}
+{%- assign norm = n | minus: min_count -%}
+{%- assign scaled = norm | times: 14 -%}
+{%- assign scaled = scaled | plus: span -%}
+{%- assign scale2 = span | times: 2 -%}
+{%- assign idx = scaled | divided_by: scale2 -%}
+{%- endif -%}
+{{ "▁▂▃▄▅▆▇█" | slice: idx, 1 }}
+{%- endfor -%}
+{% endcapture %}
 
 <p>
 {{ total }} works, as exported from
@@ -31,6 +61,12 @@ Full bibliography as BibTeX:
   </div>
   <span class="pub-filter-count" id="pub-count"></span>
 </div>
+
+<p class="pub-sparkline-row">
+  <span class="sparkline" role="img"
+        aria-label="Yearly publication trend from {{ years_asc | first }} to {{ years_asc | last }}">{{ bars | strip }}</span>
+  <span class="sparkline-legend">{{ years_asc | first }} → {{ years_asc | last }}</span>
+</p>
 
 {% for year in years %}
 {% assign year_pubs = pubs | where: "year", year | sort: "month" | reverse %}
