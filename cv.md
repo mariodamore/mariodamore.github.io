@@ -5,7 +5,8 @@ permalink: /cv/
 ---
 
 This is a short summary CV. The full record is on
-[Google Scholar](https://scholar.google.com/citations?user=7OA-cXkAAAAJ&hl=en)
+[Google Scholar](https://scholar.google.com/citations?user=7OA-cXkAAAAJ&hl=en),
+[ORCID](https://orcid.org/0000-0001-9325-6889)
 and [LinkedIn](https://www.linkedin.com/in/mdamore/).
 
 ## Research interests
@@ -18,11 +19,15 @@ spectroscopy, and software tools for planetary instrument data
 
 ### German Aerospace Center (DLR)
 
-Scientific Staff, Apr 2021 - Present (full-time)
+Scientific Staff, Apr 2008 - Present (full-time)
+
+Data Archive Manager for the Bepicolombo/MERTIS experiment, Aug 2008 - present
 
 <!-- Earlier DLR positions are listed on LinkedIn but were not exported. -->
 
-### INAF-IFSI
+### CNR/INAF-IFSI
+
+Data Archive Manager for the PFS-VEX experiment, Jan 2005 - Nov 2006 (Instrument never worked in space)
 
 Data Archive Manager for the PFS-MEX experiment, Jul 2006 - Aug 2008
 
@@ -46,11 +51,6 @@ Università degli Studi di Napoli Federico II, 1996 - 2004
 Master thesis: "Mars surface mineralogical composition: infrared spectra
 analysis techniques development".
 
-### Liceo Scientifico
-
-Secondary school, Physics, 1991 - 1996. Advanced program in mathematics,
-physics and informatics.
-
 ## Selected publications
 
 A complete list is on the [Publications](/publications/) page.
@@ -66,10 +66,18 @@ A complete list is on the [Publications](/publications/) page.
 - Mercury's hollows: Constraints on formation and composition from the
   analysis of the MESSENGER, *Journal of Geophysical Research: Planets* (2013)
 
-## Projects
+## Projectceos
 
-- MERTIS (Mar 2003 - Present)
-- Planetary Emissivity Laboratory (May 2006 - Present)
+- MARSEXPRESS PFS (2004-2008, target: Mars)
+- VENUSEXPRESS/PFS (2004-2005, target: Venus)
+- Bepicolombo/MERTIS (2008 - Present, target: Mercury )
+- MESSENGER/MASCS (2008-2011, target: Mercury)
+- Planetary Emissivity Laboratory (2008 - Present, target: laboratory samples)
+
+Collaborated with team of:
+
+- DAWN VIR (target: Vesta)
+- Hayabusa NIRS3(target: Ruygu)
 
 ## Tools and software
 
@@ -92,7 +100,9 @@ See [Projects](/projects/) for the full list.
 
 ## Contact
 
+- ORCID: [0000-0001-9325-6889](https://orcid.org/0000-0001-9325-6889)
+- Institution: [German Aerospace Center (DLR), Institute of Space Research](https://www.dlr.de/en/wr/)
 - GitHub: [mariodamore](https://github.com/mariodamore)
 - LinkedIn: [mdamore](https://www.linkedin.com/in/mdamore/)
 - Google Scholar: [7OA-cXkAAAAJ](https://scholar.google.com/citations?user=7OA-cXkAAAAJ&hl=en)
-  <!-- TODO: add email -->
+
