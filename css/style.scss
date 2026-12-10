@@ -251,7 +251,9 @@ table {
 //   -- centers page content
 
 .container {
-  max-width: 38rem;
+  width:         75vw;
+  max-width:     60rem;    // keep line length readable on wide screens
+  min-width:     22rem;    // keep content readable on small screens
   padding-left:  1rem;
   padding-right: 1rem;
   margin-left:  auto;
