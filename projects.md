@@ -23,6 +23,10 @@ Jupyter Notebook. Also on
 A quick and small Docker image for reading VICAR image files, a format widely
 used in planetary mission data. Dockerfile.
 
+### [podman-dachs](https://github.com/mariodamore/podman-dachs)
+Recipes for building and running GAVO DaCHS in containers. Podman, forked
+from [gavodachs/docker-dachs](https://github.com/gavodachs/docker-dachs).
+
 ## Examples and teaching material
 
 ### [spectral_indexes_generation](https://github.com/mariodamore/spectral_indexes_generation)

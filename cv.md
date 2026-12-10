@@ -66,7 +66,7 @@ A complete list is on the [Publications](/publications/) page.
 - Mercury's hollows: Constraints on formation and composition from the
   analysis of the MESSENGER, *Journal of Geophysical Research: Planets* (2013)
 
-## Projectceos
+## Projects
 
 - MARSEXPRESS PFS (2004-2008, target: Mars)
 - VENUSEXPRESS/PFS (2004-2005, target: Venus)
