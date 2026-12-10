@@ -341,3 +341,154 @@ table {
   }
 }
 
+
+///////////////////////////
+// Publications
+
+.year-count {
+  color:     var(--post-date-color);
+  font-size: 60%;
+  font-weight: 400;
+}
+
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 1rem;
+  }
+}
+
+.pub-title {
+  font-weight: bold;
+  color:       var(--post-title-color);
+}
+
+.pub-badge {
+  display:      inline-block;
+  margin-left:  .4rem;
+  padding:      0 .45em;
+  font-size:    .65rem;
+  line-height:  1.6;
+  vertical-align: 2px;
+  border-radius: 3px;
+  color:        var(--blockquote-color);
+  border:       1px solid var(--blockquote-border-color);
+}
+
+.pub-meta {
+  font-size:  .85rem;
+  color:      var(--blockquote-color);
+}
+
+
+///////////////////////////
+// Publications filter
+
+.pub-filter {
+  margin-bottom: 1.5rem;
+}
+
+.pub-filter-search {
+  width: 100%;
+  padding:      .35rem .6rem;
+  font-size:    .9rem;
+  font-family:  $font-family;
+  color:        var(--body-color);
+  background:   var(--body-background-color);
+  border:       1px solid var(--blockquote-border-color);
+  border-radius: 4px;
+
+  &:focus {
+    outline:     none;
+    border-color: var(--link-color);
+  }
+}
+
+.pub-filter-types {
+  margin-top: .5rem;
+}
+
+.pub-filter-label {
+  font-size:   .8rem;
+  color:       var(--post-date-color);
+  margin-right: .2rem;
+}
+
+.pub-filter-sep {
+  color:     var(--blockquote-border-color);
+  margin:    0 .5rem;
+  user-select: none;
+}
+
+.pub-filter-btn {
+  padding:      .1rem .6rem;
+  margin-right: .3rem;
+  font-size:    .75rem;
+  font-family:  $font-family;
+  color:        var(--blockquote-color);
+  background:   transparent;
+  border:       1px solid var(--blockquote-border-color);
+  border-radius: 4px;
+  cursor:       pointer;
+
+  &:hover,
+  &:focus {
+    color:        var(--link-color);
+    border-color: var(--link-color);
+  }
+
+  &.is-active {
+    color:            var(--body-background-color);
+    background-color: var(--link-color);
+    border-color:     var(--link-color);
+  }
+}
+
+.pub-filter-count {
+  margin-left: .5rem;
+  font-size:   .8rem;
+  color:       var(--post-date-color);
+}
+
+
+///////////////////////////
+// Collapsing publication years
+
+.pub-year {
+  margin-bottom: 1rem;
+
+  summary {
+    cursor: pointer;
+    list-style: none;          // hide default marker
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover h2,
+    &:focus h2 {
+      color: var(--link-color);
+    }
+
+    // + / - indicator
+    &::before {
+      content: '+';
+      display:       inline-block;
+      width:         1.1em;
+      color:         var(--post-date-color);
+      font-weight:   bold;
+      margin-right:  .2rem;
+    }
+  }
+
+  &[open] summary::before {
+    content: '−';
+  }
+
+  h2 {
+    display: inline;           // heading inline with the +/- sign
+    margin-top: 1rem;
+  }
+}
