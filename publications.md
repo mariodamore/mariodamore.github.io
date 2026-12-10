@@ -63,7 +63,7 @@ Full bibliography as BibTeX:
 </div>
 
 <p class="pub-sparkline-row">
-  <span class="sparkline" role="img"
+  <span class="sparkline" id="pub-sparkline" role="img"
         aria-label="Yearly publication trend from {{ years_asc | first }} to {{ years_asc | last }}">{{ bars | strip }}</span>
   <span class="sparkline-legend">{{ years_asc | first }} → {{ years_asc | last }}</span>
 </p>
@@ -113,7 +113,36 @@ Full bibliography as BibTeX:
   var sections = Array.prototype.slice.call(
     document.querySelectorAll('.pub-year'));
   var count = document.getElementById('pub-count');
+  var sparkline = document.getElementById('pub-sparkline');
+  var defaultBars = sparkline ? sparkline.textContent : '';
+  var defaultLabel = sparkline ? sparkline.getAttribute('aria-label') : '';
+  var BARS = '▁▂▃▄▅▆▇█';
   var activeType = 'all';
+
+  // Full year axis (oldest to newest), taken from the rendered items.
+  var yearSet = {};
+  items.forEach(function (li) { yearSet[li.dataset.year] = true; });
+  var axis = Object.keys(yearSet).sort(function (a, b) { return a - b; });
+
+  function drawSparkline() {
+    if (!sparkline) return;
+    var counts = {};
+    axis.forEach(function (y) { counts[y] = 0; });
+    items.forEach(function (li) {
+      if (li.style.display !== 'none') counts[li.dataset.year]++;
+    });
+    var min = Infinity, max = -Infinity;
+    axis.forEach(function (y) {
+      if (counts[y] < min) min = counts[y];
+      if (counts[y] > max) max = counts[y];
+    });
+    var bars = axis.map(function (y) {
+      if (max === 0) return BARS[0];       // nothing visible: flat baseline
+      var idx = max === min ? 7 : Math.round((counts[y] - min) / (max - min) * 7);
+      return BARS[idx];
+    }).join('');
+    sparkline.textContent = bars;
+  }
 
   function apply() {
     var q = input.value.trim().toLowerCase();
@@ -127,6 +156,16 @@ Full bibliography as BibTeX:
       if (show) shown++;
     });
     count.textContent = shown === items.length ? '' : shown + ' / ' + items.length;
+
+    // Sparkline follows the visible set; build-time bars cover no-JS/print.
+    if (filtering) {
+      drawSparkline();
+      sparkline.setAttribute('aria-label',
+        defaultLabel + ' (filtered, ' + shown + ' works)');
+    } else {
+      sparkline.textContent = defaultBars;
+      sparkline.setAttribute('aria-label', defaultLabel);
+    }
 
     // While filtering: hide empty years, auto-open years with matches.
     sections.forEach(function (section) {
