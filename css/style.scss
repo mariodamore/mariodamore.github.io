@@ -517,3 +517,73 @@ table {
   font-size:   .8rem;
   color:       var(--post-date-color);
 }
+
+
+///////////////////////////
+// Print
+
+@media print {
+  // Force the light palette regardless of theme switch or OS preference
+  :root,
+  [data-theme="dark"] {
+    color-scheme: light;
+
+    --masthead-color:         #505050;
+    --masthead-small-color:   #c0c0c0;
+
+    --post-title-color:       #303030;
+    --post-date-color:        #9a9a9a;
+
+    --body-color:            #515151;
+    --body-background-color: #fff;
+
+    --link-color:            #268bd2;
+
+    --headings-color:        #313131;
+
+    --strong-color:          #303030;
+
+    --pre-background-color:  #f9f9f9;
+
+    --blockquote-color:        #7a7a7a;
+    --blockquote-border-color: #e5e5e5;
+
+    --table-border-color:         #e5e5e5;
+    --table-odd-background-color: #f9f9f9;
+  }
+
+  // No interactivity on paper
+  .theme-switch,
+  .pub-filter,
+  .pub-filter-count,
+  #pub-collapse-all,
+  #pub-expand-all {
+    display: none;
+  }
+
+  // Expand every collapsible year section
+  .pub-year {
+    display: block !important;
+
+    &:not([open]) .pub-list {
+      display: block !important;
+    }
+  }
+
+  // Keep links readable and show DOIs, which are the useful part on paper
+  a {
+    color: #268bd2;
+    text-decoration: none;
+  }
+
+  .pub-meta a[href^="https://doi.org/"]::after {
+    content: " (" attr(href) ")";
+    font-size: .75em;
+    color: var(--blockquote-color);
+  }
+
+  // Browsers strip backgrounds by default; rely on borders, not fills
+  body {
+    background: #fff;
+  }
+}
