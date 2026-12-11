@@ -62,16 +62,42 @@ analysis techniques development".
 
 A complete list is on the [Publications](/publications/) page.
 
-- Thermal Modeling of Mercury's Surface: Parameter Estimation from MERTIS
-  Flyby Data (2025)
-- Impact of thermal weathering on Mercury's reflectance,
-  *Geophysical Research Letters* (2025)
-- Studying the composition and mineralogy of the Hermean surface with the
-  MERTIS instrument, *Space Science Reviews* (2020)
-- Rationale for BepiColombo studies of Mercury's surface and composition,
-  *Space Science Reviews* (2020)
-- Mercury's hollows: Constraints on formation and composition from the
-  analysis of the MESSENGER, *Journal of Geophysical Research: Planets* (2013)
+<ul class="pub-list">
+  <li>
+    <span class="pub-title">Impact of thermal weathering on Mercury's reflectance</span>
+    <br>
+    <span class="pub-meta">Geophysical Research Letters, 2025
+      · <a href="https://doi.org/10.1029/2024gl113933">doi:10.1029/2024gl113933</a></span>
+  </li>
+  <li>
+    <span class="pub-title">Studying the composition and mineralogy of the Hermean
+      surface with the MERTIS instrument</span>
+    <br>
+    <span class="pub-meta">Space Science Reviews, 2020
+      · <a href="https://doi.org/10.1007/s11214-020-00732-4">doi:10.1007/s11214-020-00732-4</a></span>
+  </li>
+  <li>
+    <span class="pub-title">Rationale for BepiColombo studies of Mercury's surface
+      and composition</span>
+    <br>
+    <span class="pub-meta">Space Science Reviews, 2020
+      · <a href="https://doi.org/10.1007/s11214-020-00694-7">doi:10.1007/s11214-020-00694-7</a></span>
+  </li>
+  <li>
+    <span class="pub-title">Thermal infrared emissivity of felsic-rich to mafic-rich
+      analogues of hot planetary regoliths</span>
+    <br>
+    <span class="pub-meta">Earth and Planetary Science Letters, 2020
+      · <a href="https://doi.org/10.1016/j.epsl.2020.116089">doi:10.1016/j.epsl.2020.116089</a></span>
+  </li>
+  <li>
+    <span class="pub-title">Mercury's hollows: constraints on formation and composition
+      from analysis of geological setting and spectral reflectance</span>
+    <br>
+    <span class="pub-meta">Journal of Geophysical Research: Planets, 2013
+      · <a href="https://doi.org/10.1029/2012je004174">doi:10.1029/2012je004174</a></span>
+  </li>
+</ul>
 
 ## Projects
 
