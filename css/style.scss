@@ -142,6 +142,26 @@ h4, h5, h6 {
   font-size: 1rem;
 }
 
+// Page section headings (h2) and the entries under them (h3) must not read as
+// the same level: h2 gets a rule across the column, h3 is indented and marked
+// with a left bar. Scoped to #content so the masthead h3 is untouched.
+#content > h2 {
+  margin-top:    2.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: .3rem;
+  font-size:     1.6rem;
+  letter-spacing: .01em;
+  border-bottom: 1px solid var(--blockquote-border-color);
+}
+
+#content > h3 {
+  margin-top:    1.75rem;
+  margin-left:   1.25rem;
+  padding-left:  .9rem;
+  font-size:     1.15rem;
+  border-left:   3px solid var(--blockquote-border-color);
+}
+
 /////////////
 // Body text
 
