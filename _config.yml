@@ -6,3 +6,8 @@ url: "https://mariodamore.github.io"
 exclude:
   - tags
   - README.md
+  # agent files: never part of the published site (.ai/ and .agents/ are
+  # dot-directories, already skipped by Jekyll; AGENTS.md is not)
+  - AGENTS.md
+  - .ai
+  - .agents
