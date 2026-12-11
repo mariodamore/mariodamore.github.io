@@ -2,10 +2,10 @@
     of NIR hyperspectral images on Mars
   year: 2026
   month: 0
-  type: conference
+  type: other
   doi: 10.22541/essoar.177046396.63331139/v1
   url: http://dx.doi.org/10.22541/essoar.177046396.63331139/v1
-  venue: Wiley
+  venue: ESS Open Archive (preprint)
   authors:
   - Baschetti, Beatrice
   - D’Amore, Mario
@@ -33,7 +33,7 @@
   type: conference
   doi: 10.5194/egusphere-egu26-20040
   url: http://dx.doi.org/10.5194/egusphere-egu26-20040
-  venue: Copernicus GmbH
+  venue: EGU General Assembly 2026
   authors:
   - Domac, Akin
   - Adeli, Solmaz
@@ -59,7 +59,7 @@
   type: conference
   doi: 10.5194/epsc2026-333
   url: http://dx.doi.org/10.5194/epsc2026-333
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2026
   authors:
   - Verma, Nimisha
   - Helbert, Jörn
@@ -81,7 +81,7 @@
   type: conference
   doi: 10.5194/epsc2026-839
   url: http://dx.doi.org/10.5194/epsc2026-839
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2026
   authors:
   - Giacomini, Lorenza
   - Galiano, Anna
@@ -101,7 +101,7 @@
   type: conference
   doi: 10.5194/epsc2026-410
   url: http://dx.doi.org/10.5194/epsc2026-410
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2026
   authors:
   - Van den Neucker, Aurelie
   - Helbert, Joern
@@ -122,7 +122,7 @@
   type: conference
   doi: 10.5194/epsc2026-633
   url: http://dx.doi.org/10.5194/epsc2026-633
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2026
   authors:
   - Byrne, William
   - Betton, Quentin
@@ -134,7 +134,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1467
   url: http://dx.doi.org/10.5194/epsc-dps2025-1467
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Kacholia, Devanshi
   - Verma, Nimisha
@@ -156,7 +156,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1825
   url: http://dx.doi.org/10.5194/epsc-dps2025-1825
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Adeli, Solmaz
   - Helbert, Joern
@@ -176,7 +176,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1815
   url: http://dx.doi.org/10.5194/epsc-dps2025-1815
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Ivanovski, Stavro Lambrov
   - Verma, Nimisha
@@ -194,7 +194,7 @@
   type: conference
   doi: 10.5194/egusphere-egu25-8261
   url: http://dx.doi.org/10.5194/egusphere-egu25-8261
-  venue: Copernicus GmbH
+  venue: EGU General Assembly 2025
   authors:
   - Giacomini, Lorenza
   - Galiano, Anna
@@ -212,7 +212,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1388
   url: http://dx.doi.org/10.5194/epsc-dps2025-1388
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Giacomini, Lorenza
   - Galiano, Anna
@@ -242,7 +242,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1803
   url: http://dx.doi.org/10.5194/epsc-dps2025-1803
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Verma, Nimisha
   - Helbert, Jörn
@@ -267,7 +267,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-786
   url: http://dx.doi.org/10.5194/epsc-dps2025-786
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Angrisani, Marianna
   - Palomba, Ernesto
@@ -288,7 +288,7 @@
   type: conference
   doi: 10.5194/epsc-dps2025-1516
   url: http://dx.doi.org/10.5194/epsc-dps2025-1516
-  venue: Copernicus GmbH
+  venue: EPSC-DPS Joint Meeting 2025
   authors:
   - Verma, Nimisha
   - Helbert, Jörn
@@ -306,7 +306,7 @@
   type: conference
   doi: 10.5194/epsc2020-560
   url: http://dx.doi.org/10.5194/epsc2020-560
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2020
   authors:
   - Alemanno, Giulia
   - Maturilli, Alessandro
@@ -318,7 +318,7 @@
   type: conference
   doi: 10.5194/epsc2024-220
   url: http://dx.doi.org/10.5194/epsc2024-220
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - Galiano, Anna
   - Munaretto, Giovanni
@@ -343,7 +343,7 @@
   type: conference
   doi: 10.5194/epsc2020-275
   url: http://dx.doi.org/10.5194/epsc2020-275
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2020
   authors:
   - Maturilli, Alessandro
   - Helbert, Joern
@@ -357,14 +357,14 @@
   type: conference
   doi: 10.5194/epsc2024-1113
   url: http://doi.org/10.5194/epsc2024-1113
-  venue: ''
+  venue: European Planetary Science Congress 2024
   authors:
-  - Mario D{'}Amore
-  - J{\"o}rn Helbert
+  - Mario D'Amore
+  - Jorn Helbert
   - Solmaz Adeli
   - Alessandro Maturilli
   - Oceane Barraud
-  - J{\"o}rg Knollenberg
+  - Jorg Knollenberg
   - Giulia Alemanno
   - Aurelie Van den Neucker
   - Nimisha Verma
@@ -380,7 +380,7 @@
   type: conference
   doi: 10.5194/epsc2024-756
   url: http://dx.doi.org/10.5194/epsc2024-756
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - Baschetti, Beatrice
   - D’Amore, Mario
@@ -393,7 +393,7 @@
   type: conference
   doi: 10.5194/epsc2024-1047
   url: http://dx.doi.org/10.5194/epsc2024-1047
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - Barraud, Océane
   - Helbert, Jörn
@@ -407,7 +407,7 @@
   type: conference
   doi: 10.5194/epsc2020-271
   url: http://dx.doi.org/10.5194/epsc2020-271
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2020
   authors:
   - Maturilli, Alessandro
   - Helbert, Joern
@@ -421,7 +421,7 @@
   type: conference
   doi: 10.5194/epsc2021-398
   url: http://dx.doi.org/10.5194/epsc2021-398
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2021
   authors:
   - Nass, Andrea
   - Mühlbauer, Martin
@@ -438,7 +438,7 @@
   type: conference
   doi: 10.5194/epsc2021-335
   url: http://dx.doi.org/10.5194/epsc2021-335
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2021
   authors:
   - Manaud, Nicolas
   - Million, Chase
@@ -459,7 +459,7 @@
   type: conference
   doi: 10.5194/epsc2021-292
   url: http://dx.doi.org/10.5194/epsc2021-292
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2021
   authors:
   - Longobardo, Andrea
   - Palomba, Ernesto
@@ -477,7 +477,7 @@
   type: conference
   doi: 10.5194/epsc2024-828
   url: http://dx.doi.org/10.5194/epsc2024-828
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - Verma, Nimisha
   - Helbert, Joern
@@ -496,7 +496,7 @@
   type: conference
   doi: 10.5194/epsc2020-240
   url: http://dx.doi.org/10.5194/epsc2020-240
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2020
   authors:
   - D’Amore, Mario
   - Helbert, Jörn
@@ -513,7 +513,7 @@
   type: conference
   doi: 10.5194/epsc2024-733
   url: http://dx.doi.org/10.5194/epsc2024-733
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - Van den Neucker, Aurelie
   - Helbert, Joern
@@ -537,7 +537,7 @@
   type: conference
   doi: 10.5194/epsc2021-553
   url: http://dx.doi.org/10.5194/epsc2021-553
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2021
   authors:
   - D’Amore, Mario
   - Ernesto, Palomba
@@ -551,7 +551,7 @@
   type: conference
   doi: 10.5194/epsc2024-195
   url: http://dx.doi.org/10.5194/epsc2024-195
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2024
   authors:
   - D’Amore, Mario and
 - title: ESA/Bepicolombo/MERTIS/TIS Venus Flyby 2 data
@@ -571,7 +571,7 @@
   type: conference
   doi: 10.5194/egusphere-egu23-2968
   url: http://dx.doi.org/10.5194/egusphere-egu23-2968
-  venue: Copernicus GmbH
+  venue: EGU General Assembly 2023
   authors:
   - Arnold, Gabriele
   - Haus, Rainer
@@ -580,14 +580,14 @@
   - Maturilli, Alessandro
   - Saeuberlich, Thomas
   - Hiesinger, Harald
-- title: Approach towards a Holistic Management of Research Data in Planetary SciencetextemdashUse Case
-    Study Based on Remote Sensing Data
+- title: Approach towards a Holistic Management of Research Data in Planetary Science—Use Case Study Based
+    on Remote Sensing Data
   year: 2022
   month: 3
   type: article
   doi: 10.3390/rs14071598
   url: https://doi.org/10.3390%2Frs14071598
-  venue: Remote Sensing}
+  venue: Remote Sensing
   authors:
   - Andrea Nass
   - Martin MÃ¼hlbauer
@@ -599,16 +599,16 @@
   - Thomas Roatsch
   - GÃ¼nter Strunz
   - JÃ¶rn Helbert
-- title: Automated surface mapping via unsupervised learning and classification of Mercury VisibletextendashNear-Infrared
+- title: Automated surface mapping via unsupervised learning and classification of Mercury Visible–Near-Infrared
     reflectance spectra
   year: 2022
   month: 0
-  type: other
+  type: article
   doi: 10.1016/b978-0-12-818721-0.00016-1
   url: https://doi.org/10.1016%2Fb978-0-12-818721-0.00016-1
-  venue: Elsevier
+  venue: Machine Learning for Planetary Science
   authors:
-  - Mario D{\textquotesingle}Amore
+  - Mario D'Amore
   - Sebastiano Padovan
 - title: Martian Atmospheric Spectral End‐Members Retrieval From ExoMars Thermal Infrared (TIRVIM) Data
   year: 2022
@@ -634,7 +634,7 @@
   type: conference
   doi: 10.5194/epsc2022-48
   url: http://dx.doi.org/10.5194/epsc2022-48
-  venue: Copernicus GmbH
+  venue: European Planetary Science Congress 2022
   authors:
   - Manaud, Nicolas
   - Million, Chase
@@ -652,13 +652,13 @@
 - title: The new and unique challenges of planetary missions
   year: 2022
   month: 0
-  type: other
+  type: article
   doi: 10.1016/b978-0-12-818721-0.00009-4
   url: https://doi.org/10.1016%2Fb978-0-12-818721-0.00009-4
-  venue: Elsevier
+  venue: Machine Learning for Planetary Science
   authors:
   - Jörn Helbert
-  - Mario D{\textquotesingle}Amore
+  - Mario D'Amore
 - title: 'Towards interoperable metadata description for imagery data of our Earth and other planets:
     Connection between ocean floor and planetary surfaces'
   year: 2022
@@ -666,7 +666,7 @@
   type: conference
   doi: 10.5194/egusphere-egu22-12330
   url: http://dx.doi.org/10.5194/egusphere-egu22-12330
-  venue: Copernicus GmbH
+  venue: EGU General Assembly 2022
   authors:
   - Naß, Andrea
   - Schoening, Timm
@@ -681,12 +681,12 @@
     BepiColombo
   year: 2021
   month: 8
-  type: other
+  type: conference
   doi: 10.1117/12.2593452
   url: https://doi.org/10.1117%2F12.2593452
-  venue: '{SPIE}'
+  venue: Proceedings of SPIE
   authors:
-  - Mario D{\textquotesingle}Amore
+  - Mario D'Amore
   - J. Helbert
   - Alessandro Maturilli
   - Jörg Knollenberg
@@ -699,29 +699,25 @@
   year: 2021
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Icarus
   authors:
   - Alemanno, G.
   - Maturilli, A.
-  - D{'}Amore, M.
-  - Helbert, J.}
+  - D'Amore, M.
+  - Helbert, J.
 - title: Scientific and instrumental requirements for VIS/IR studies of Venusian atmosphere from the upper
     cloud level down to the surface in the light of future space missions
   year: 2021
   month: 0
-  type: article
-  doi: ''
-  url: ''
-  venue: Proceedings of SPIE - The International Society for Optical Engineering
+  type: conference
+  venue: Proceedings of SPIE
   authors:
   - Arnold, G.E.
   - Haus, R.
   - Helbert, J.
   - Kappel, D.
-  - D{'}Amore, M.
-  - Maturilli, A.}
+  - D'Amore, M.
+  - Maturilli, A.
 - title: Unsupervised classification of Mercury’S Visible–Near-Infrared MASCS/MESSENGER reflectance spectra
     for automated surface mapping.
   year: 2021
@@ -729,7 +725,7 @@
   type: conference
   doi: 10.5194/egusphere-egu21-2661
   url: http://dx.doi.org/10.5194/egusphere-egu21-2661
-  venue: Copernicus GmbH
+  venue: EGU General Assembly 2021
   authors:
   - D’Amore, Mario
   - Helbert, Jörn
@@ -742,23 +738,23 @@
   type: article
   doi: 10.1016/j.epsl.2020.116424
   url: https://doi.org/10.1016%2Fj.epsl.2020.116424
-  venue: Earth and Planetary Science Letters}
+  venue: Earth and Planetary Science Letters
   authors:
   - G. Alemanno
   - A. Maturilli
   - J. Helbert
-  - M. D{\textquotesingle}Amore
+  - M. D'Amore
 - title: Research products across space missions – a prototype for central storage, visualization and
-    usability}
+    usability
   year: 2020
   month: 3
   type: conference
   doi: 10.5194/egusphere-egu2020-21882
   url: https://doi.org/10.5194%2Fegusphere-egu2020-21882
-  venue: Copernicus {GmbH}
+  venue: EGU General Assembly 2020
   authors:
-  - Mario D{\textquotesingle}Amore
-  - Andrea Na{\ss}
+  - Mario D'Amore
+  - Andrea Naß
   - Martin MÃ¼hlbauer
   - Torsten Heinen
   - Mathias Boeck
@@ -771,13 +767,11 @@
   year: 2020
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Icarus
   authors:
   - Galiano, A.
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Zinzi, A.
   - Dirri, F.
   - Longobardo, A.
@@ -800,7 +794,7 @@
   - Shirai, K.
   - Hirata, N.
   - Matsumoto, K.
-  - Tsuda, Y.}
+  - Tsuda, Y.
 - title: 'Global Multivariate Spectral Analysis of Mercury and the Identification of Geochemical Terrains:
     Derived from the MASCS Spectrometer onboard NASA’s MESSENGER Mission'
   year: 2020
@@ -808,7 +802,7 @@
   type: other
   doi: 10.1002/essoar.10501760.1
   url: http://dx.doi.org/10.1002/essoar.10501760.1
-  venue: Wiley
+  venue: ESS Open Archive (preprint)
   authors:
   - Varatharajan, Indhu
   - D’Amore, Mario
@@ -819,17 +813,15 @@
   year: 2020
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Earth and Planetary Science Letters
   authors:
   - Ferrari, S.
   - Maturilli, A.
   - Carli, C.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Helbert, J.
   - Nestola, F.
-  - Hiesinger, H.}
+  - Hiesinger, H.
 - title: 'Analysis of the MESSENGER MASCS photometric targets part II: Photometric variability between
     geomorphological units'
   year: 2019
@@ -837,10 +829,10 @@
   type: article
   doi: 10.1016/j.icarus.2018.07.018
   url: https://doi.org/10.1016%2Fj.icarus.2018.07.018
-  venue: Icarus}
+  venue: Icarus
   authors:
   - Deborah L. Domingue
-  - Mario D{\textquotesingle}Amore
+  - Mario D'Amore
   - Sabrina Ferrari
   - JÃ¶rn Helbert
   - Noam R. Izenberg
@@ -848,30 +840,26 @@
     Retrieval
   year: 2019
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Alemanno, G.
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Varatharajan, I.
   - Arnold, G.
 - title: 'Global Spectral Parameter Map of Mercury: Derived from MASCS Spectrometer Onboard NASA MESSENGER
     Mission'
   year: 2019
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Varatharajan, I.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Domingue, D.
   - Helbert, J.
   - Maturilli, A.
@@ -879,13 +867,11 @@
     and Deconvolution System Training'
   year: 2019
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Maturilli, A.
   - Miyamoto, H.
   - Niihara, T.
@@ -898,13 +884,11 @@
     First Inflight Calibration Results'
   year: 2019
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Varatharajan, I.
@@ -917,12 +901,10 @@
     and NASA VERITAS Missions to Venus
   year: 2019
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Dyar, D.
   - Walter, I.
@@ -935,7 +917,7 @@
   - Ferrari, S.
   - Mueller, N.
   - Kappel, D.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Boerner, A.
   - Tsang, C.
   - Arnold, G.
@@ -945,10 +927,10 @@
     onboard Bepi Colombo
   year: 2018
   month: 10
-  type: other
+  type: conference
   doi: 10.1117/12.2321051
   url: http://dx.doi.org/10.1117/12.2321051
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - D’Amore, Mario
   - Helbert, Joern
@@ -966,10 +948,10 @@
 - title: Mapping Trojan asteroids in the thermal infrared with TROTIS
   year: 2018
   month: 9
-  type: other
+  type: conference
   doi: 10.1117/12.2320111
   url: http://dx.doi.org/10.1117/12.2320111
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Helbert, Jörn
   - Börner, Anko
@@ -990,10 +972,10 @@
     on its way to Mercury
   year: 2018
   month: 9
-  type: other
+  type: conference
   doi: 10.1117/12.2319940
   url: http://dx.doi.org/10.1117/12.2319940
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Maturilli, Alessandro
   - Helbert, Jörn
@@ -1004,10 +986,10 @@
 - title: 'The Planetary Spectroscopy Laboratory (PSL): wide spectral range, wider sample temperature range'
   year: 2018
   month: 9
-  type: other
+  type: conference
   doi: 10.1117/12.2319944
   url: http://dx.doi.org/10.1117/12.2319944
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Maturilli, Alessandro
   - Helbert, Jörn
@@ -1017,10 +999,10 @@
 - title: 'The Venus Emissivity Mapper (VEM): obtaining global mineralogy of Venus from orbit'
   year: 2018
   month: 9
-  type: other
+  type: conference
   doi: 10.1117/12.2320112
   url: http://dx.doi.org/10.1117/12.2320112
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Helbert, Jörn
   - Dyar, Melinda D.
@@ -1058,30 +1040,26 @@
 - title: A Spectral Library of Emissivity Spectra for MERTIS on BepiColombo
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'Mercury: Current and Future Science of the Innermost Planet'
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
   - Varatharajan, I.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Hiesinger, H.
 - title: Analysis of spectral orbital and laboratory data to further constrain Martian habitable environments
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Alemanno, Giulia
   - Maturilli, Alessandro
   - Helbert, Joern
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Varatharajan, Indhu
   - Noack, Lena
 - title: 'Analysis of the MESSENGER MASCS Photometric Targets Part I: Photometric Standardization for
@@ -1089,7 +1067,7 @@
   year: 2018
   month: 0
   type: article
-  doi: https://doi.org/10.1016/j.icarus.2018.07.019
+  doi: 10.1016/j.icarus.2018.07.019
   url: http://www.sciencedirect.com/science/article/pii/S0019103518302148
   venue: Icarus
   authors:
@@ -1097,49 +1075,43 @@
   - Mario D'Amore
   - Sabrina Ferrari
   - Jörn Helbert
-  - Noam R. Izenberg}
+  - Noam R. Izenberg
 - title: 'Archive, Access, and Supply of Scientifically Derived Data: A Data Model for Multi-Parameterized
     Querying Where Spectral Data Base Meets GIS-Based Mapping Archive'
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Planetary Science Informatics and Data Analytics Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Nass, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Helbert, J.
 - title: 'Deconvolution of Mid-Infrared Telescope Spectra of Mercury using Machine Learning: Supporting
     MERTIS onboard ESA/JAXA BepiColombo mission'
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Varatharajan, Indhu
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Maturilli, Alessandro
-  - Helbert, J{\"o}rn
+  - Helbert, Jorn
   - Hiesinger, Harald
 - title: Gaining a global perspective on the surface composition of Venus from orbit through near infrared
     observations - with a little help from machine learning approaches
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Dyar, M. D.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Varatharajan, I.
 - title: Gaining a global perspective on the surface composition of Venus from orbit through near infrared
@@ -1149,7 +1121,7 @@
   type: other
   doi: 10.1002/essoar.10500120.1
   url: http://dx.doi.org/10.1002/essoar.10500120.1
-  venue: Wiley
+  venue: ESS Open Archive (preprint)
   authors:
   - Helbert, Jörn
   - Dyar, Melinda
@@ -1161,14 +1133,12 @@
     MERTIS onboard ESA/JAXA BepiColombo mission'
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Varatharajan, I.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Helbert, J.
   - Hiesinger, H.
@@ -1176,29 +1146,25 @@
     MERTIS Onboard ESA/JAXA BepiColombo
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Planetary Science Informatics and Data Analytics Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Varatharajan, I.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Helbert, J.
   - Hiesinger, H.
 - title: Mapping Trojan Asteroids in the thermal infrared with TROTIS
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - Helbert, J{\"o}rn
+  - Mario D'Amore
+  - Helbert, Jorn
   - Maturilli, Alessandro
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Grott, Matthias
   - Knollenberg, Joerg
   - Arnold, Gabriele
@@ -1207,21 +1173,19 @@
   - Okada, Tatsuaki
   - Vernazza, Pierre
   - Rivkin, Andrew
-  - M{\"u}ller, Thomas
-  - B{\"o}rner, Anko
+  - Muller, Thomas
+  - Borner, Anko
   - Walter, Ingo
 - title: MERTIS — Unleashing the Power of the Thermal Infrared on Mercury
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'Mercury: Current and Future Science of the Innermost Planet'
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Varatharajan, I.
   - Hiesinger, H.
   - Mertis Team
@@ -1229,15 +1193,13 @@
     During the Flybys of the ESA-JAXA Bepicolombo Spacecraft
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Garcia-Munoz, A.
   - Arnold, G.
   - Haus, R.
@@ -1262,28 +1224,24 @@
     reflectance spectra
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, Mario
-  - Helbert, J{\"o}rn
+  - Mario D'Amore
+  - D'Amore, Mario
+  - Helbert, Jorn
   - Maturilli, Alessandro
   - Varatharajan, Indhu
 - title: Status of the Mercury Thermal Radiometer and Thermal Infrared Spectrometer (MERTIS) for BepiColombo
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Hiesinger, H.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Peter, G.
   - Walter, I.
@@ -1294,26 +1252,22 @@
 - title: The Planetary Spectroscopy Laboratory (PSL)
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, Alessandro
-  - Helbert, J{\"o}rn
+  - Helbert, Jorn
   - Varatharajan, Indhu
   - Rosas Ortiz, Yaquelin
-  - D{'}Amore, Mario
+  - D'Amore, Mario
 - title: The Venus Emissivity Mapper (VEM) — Obtaining Global Mineralogy of Venus from Orbit
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: LPI Contributions
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Dyar, D.
   - Walter, I.
@@ -1325,7 +1279,7 @@
   - Ferrari, S.
   - Mueller, N.
   - Kappel, D.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Boerner, A.
   - Tsang, C.
   - Arnold, G.
@@ -1334,12 +1288,10 @@
 - title: Venus Surface Oxidation and Weatehring as Viewed from Orbit with Six-Window VNIR Spectroscopy
   year: 2018
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: LPI Contributions
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Dyar, M. D.
   - Helbert, J.
   - Boucher, T.
@@ -1348,16 +1300,16 @@
   - Widemann, T.
   - Marcq, E.
   - Ferrari, S.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Muller, N.
   - Smrekar, S.
 - title: The Venus Emissivity Mapper concept
   year: 2017
   month: 8
-  type: other
+  type: conference
   doi: 10.1117/12.2275666
   url: http://dx.doi.org/10.1117/12.2275666
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Helbert, Joern
   - Arnold, Gabriele E.
@@ -1390,13 +1342,11 @@
 - title: Automatic Machine Learning Classification Applied to Dawn/VIR Data in View of MERTIS/BepiColombo
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Le Scaon, R.
   - Palomba, E.
   - Longobardo, A.
@@ -1404,41 +1354,35 @@
 - title: Composition of MESSENGER Surface Types from Multispectral MASCS Data
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Stockstill-Cahill, K. R.
   - Cahill, J. T. S.
   - Domingue, D.
   - Izenberg, N. R.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Deconvolution of Thermal Emissivity Spectra of Mercury to their Endmember Counterparts measured
     in Simulated Mercury Surface Conditions
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Varatharajan, I.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Helbert, J.
   - Hiesinger, H.
 - title: Mapping Venus Mineralogy and Chemistry In Situ from Orbit with Six-Window VNIR Spectroscopy
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 15th Meeting of the Venus Exploration and Analysis Group (VEXAG)
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Dyar, M. D.
   - Helbert, J.
   - Boucher, T.
@@ -1448,32 +1392,28 @@
   - Marcq, E.
   - Maturilli, A.
   - Ferrari, S.
-  - D{'}Amore, M.
-  - M{\"u}ller, N.
+  - D'Amore, M.
+  - Muller, N.
   - Smrekar, S.
 - title: 'Merged data models for multi-parameterized querying: Spectral data base meets GIS-based map
     archive'
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - Na{\ss}, A.
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - Naß, A.
+  - D'Amore, M.
   - Helbert, J.
 - title: Probing Rock Type, Fe Redox State, and Transition Metal Contents with Six-Window VNIR Spectroscopy
     Under Venus Conditions
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Dyar, M. D.
   - Helbert, J.
   - Boucher, T.
@@ -1483,33 +1423,29 @@
   - Marcq, E.
   - Maturilli, A.
   - Ferrari, S.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Mueller, N.
   - Smrekar, S.
 - title: Semi-automated surface mapping via unsupervised classification
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Le Scaon, R.
   - Helbert, J.
   - Maturilli, A.
 - title: Spectrophotometric Properties of Mercury's Surface Derived from the MESSENGER MASCS Observations
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Domingue, D. L.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Helbert, J.
   - Izenberg, N.
@@ -1517,25 +1453,21 @@
     and DAWN/VIRS data.'
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Le Scaon, R.
   - Helbert, J.
   - Maturilli, A.
 - title: The Venus Emissivity Mapper (VEM) Prototype
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Wendler, D.
   - Helbert, J.
   - Walter, I.
@@ -1544,19 +1476,17 @@
   - Marcq, E.
   - Maturilli, A.
   - Ferrari, S.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Mueller, N.
   - Dyar, M.
   - Smrekar, S.
 - title: The Venus Emissivity Mapper - gaining a global perspective on the surface composition of Venus
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'AAS/Division for Planetary Sciences Meeting Abstracts #49'
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, Joern
   - Dyar, Melinda
   - Widemann, Thomas
@@ -1565,7 +1495,7 @@
   - Mueller, Nils
   - Kappel, David
   - Ferrari, Sabrina
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Tsang, Constantine
   - Arnold, Gabriele
   - Smrekar, Suzanne
@@ -1574,16 +1504,14 @@
     through near infrared observations
   year: 2017
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Dyar, M. D.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Mueller, N. T.
   - Smrekar, S. E.
@@ -1607,10 +1535,10 @@
 - title: The Venus Emissivity Mapper (VEM) concept
   year: 2016
   month: 9
-  type: other
+  type: conference
   doi: 10.1117/12.2237568
   url: http://dx.doi.org/10.1117/12.2237568
-  venue: SPIE
+  venue: Proceedings of SPIE
   authors:
   - Helbert, Joern
   - Wendler, Dennis
@@ -1652,16 +1580,14 @@
     Surface: A Tool to Interpret Thermal IR Emissivity Spectra Acquired in Remote Sensing'
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Stangarone, C.
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Tribaudino, M.
   - Prencipe, M.
@@ -1693,41 +1619,35 @@
 - title: Insolation and Resulting Surface Temperatures of the Kuiper-Rudaki Study Region on Mercury.
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EGU General Assembly Conference Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Bauch, Karin E.
   - Hiesinger, Harald
-  - D{'}Amore, Mario
-  - Helbert, J{\"o}rn
+  - D'Amore, Mario
+  - Helbert, Jorn
   - Weinauer, Julia
 - title: Location and extent of recently active lava flows on the eastern flank of Idunn Mons on Venus
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'AAS/Division for Planetary Sciences Meeting Abstracts #48'
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, Piero
+  - Mario D'Amore
+  - D'Incecco, Piero
   - Mueller, Nils
   - Helbert, Joern
-  - D{'}Amore, Mario
+  - D'Amore, Mario
 - title: Machine Learning Applied to Dawn/VIR data of Vesta in view of MERTIS/BepiColombo.
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Le Scaon, R.
   - Maturilli, A.
   - Palomba, E.
@@ -1749,26 +1669,22 @@
     the UV to the TIR and its Comparison to Remote Sensing Measurements from MESSENGER and MERTIS on BepiColombo
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Hiesinger, H.
 - title: The Venus Emissivity Mapper
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'AAS/Division for Planetary Sciences Meeting Abstracts #48'
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, Joern
   - Marcq, Emmanuel
   - Widemann, Thomas
@@ -1777,18 +1693,16 @@
   - Tsang, Constantine
   - Maturilli, Alessandro
   - Ferrari, Sabrina
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Dyar, Melinda
   - Smrekar, Suzanne
 - title: The Venus Emissivity Mapper (VEM) Concept
   year: 2016
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Wendler, D.
   - Walter, I.
@@ -1796,8 +1710,8 @@
   - Marcq, E.
   - Maturilli, A.
   - Ferrari, S.
-  - D{'}Amore, M.
-  - M{\"u}ller, N.
+  - D'Amore, M.
+  - Muller, N.
   - Dyar, M. D.
   - Smrekar, S.
 - title: Shallow crustal composition of Mercury as revealed by spectral properties and geological units
@@ -1822,37 +1736,33 @@
 - title: A Hydrothermally Altered, Mn-incrusted Marine Sediment as an Analogue for Martian Deposits?
   year: 2015
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Gross, C.
   - Bishop, J. L.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Helbert, J.
 - title: Experimental Verification of Validity for Kirchhoff's Law (E=1-R) in Vacuum and Purged Air
   year: 2015
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}amore, M.
+  - D'amore, M.
   - Ferrari, S.
 - title: 'Polymers in life sciences: Pharmaceutical and biomedical applications'
   year: 2015
   month: 0
-  type: other
+  type: article
   doi: 10.1063/1.4937329
   url: http://dx.doi.org/10.1063/1.4937329
-  venue: AIP Publishing LLC
+  venue: AIP Conference Proceedings
   authors:
   - Barba, Anna Angela
   - Dalmoro, Annalisa
@@ -1863,17 +1773,15 @@
 - title: Thermal Infrared Spectroscopy of Igneous Rocks at Simulated Mercury's Surface Environment
   year: 2015
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Ferrari, S.
   - Maturilli, A.
   - Carli, C.
   - Stojic, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Helbert, J.
   - Hiesinger, H.
   - Nestola, F.
@@ -1881,17 +1789,15 @@
     with ab initio calculated IR-HT vibrational frequencies
   year: 2015
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Stangarone, C.
   - Helbert, J.
   - Tribaudino, M.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Prencipe, M.
 - title: Biocompatible nano-micro-particles by solvent evaporation from multiple emulsions technique
@@ -1910,19 +1816,17 @@
 - title: A Search for Regional Signatures of Space Weathering on Mercury
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Domingue, D. L.
   - Peplowski, P. N.
   - Nittler, L. R.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Helbert, J.
   - Schriver, D.
-  - Tr{\'a}vn{\'i}\v{c}ek, P. M.
+  - Travnicek, P. M.
   - Murchie, S. L.
   - Denevi, B. W.
   - Vilas, F.
@@ -1933,46 +1837,40 @@
 - title: A Spectral Library of Emissivity Measurements for Asteroid Analogs
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Saladino, R.
 - title: 'Calcium Pyroxenes at Mercurian Surface Temperatures: Investigation of In-Situ Emissivity Spectra.'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EGU General Assembly Conference Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Ferrari, Sabrina
   - Maturilli, Alessandro
-  - Helbert, J{\"o}rn
+  - Helbert, Jorn
   - Rossi, Manuela
   - Nestola, Fabrizio
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Hiesinger, Harald
 - title: 'Dominici Crater Wall Hollows: Potential Spectral Evidence for Sulfide Mineralogy on Mercury'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Vilas, F.
   - Domingue, D. L.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Izenberg, N. R.
   - Klima, R. L.
   - Stockstill-Cahill, K. R.
@@ -1980,29 +1878,25 @@
 - title: 'Emissivity and Reflectance Spectra of Asteroid Analogs: Their Dependence on Emerging Angle'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
 - title: 'Hollow Promises: A Window into Mercury’s Surface Mineralogy'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 'AAS/Division for Planetary Sciences Meeting Abstracts #46'
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Vilas, Faith
   - Domingue, Deborah L.
   - Helbert, Joern
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Izenberg, Noam R.
   - Murchie, Scott L.
   - Klima, Rachel L.
@@ -2014,8 +1908,6 @@
   year: 2014
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Earth and Planetary Science Letters
   authors:
   - Maturilli, A.
@@ -2025,32 +1917,28 @@
   - Vaughan, W.M.
   - D'Amore, M.
   - Gottschalk, M.
-  - Ferrari, S.}
+  - Ferrari, S.
 - title: 'On the Effect of Emerging Angle on Emissivity Spectra: Application to Small Bodies'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
 - title: Spectral characteristics of 121 impact craters on Mercury
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, P.
+  - Mario D'Amore
+  - D'Incecco, P.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Ferrari, S.
   - Head, J. W.
@@ -2061,15 +1949,13 @@
 - title: Studying the spectral characteristics of 121 impact craters on Mercury
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EGU General Assembly Conference Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, Piero
-  - Helbert, J{\"o}rn
-  - D{'}Amore, Mario
+  - Mario D'Amore
+  - D'Incecco, Piero
+  - Helbert, Jorn
+  - D'Amore, Mario
   - Maturilli, Alessandro
   - Ferrari, Sabrina
   - Head, James W.
@@ -2080,80 +1966,70 @@
 - title: The Mercury Thermal Radiometer and Thermal Infrared Spectrometer (MERTIS) for BepiColombo
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Hiesinger, H.
   - Helbert, J.
   - Peter, G.
   - Walter, I.
-  - D{'}Amore, M.
-  - S{\"a}uberlich, T.
+  - D'Amore, M.
+  - Sauberlich, T.
   - Weber, I.
   - Morlok, A.
 - title: 'The Mercury Thermal Radiometer and Thermal Infrared Spectrometer (MERTIS) for BepiColombo: A
     Status Report'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Hiesinger, H.
   - Helbert, J.
   - Peter, G.
   - Walter, I.
-  - D{'}Amore, M.
-  - S{\"a}uberlich, T.
+  - D'Amore, M.
+  - Sauberlich, T.
   - Weber, I.
 - title: The Status of the Mercury Thermal Radiometer and Thermal Infrared Spectrometer (MERTIS) for BepiColombo
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EGU General Assembly Conference Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Hiesinger, Harald
-  - Helbert, J{\"o}rn
+  - Helbert, Jorn
   - Peter, Gisbert
   - Walter, Ingo
-  - D{'}Amore, Mario
-  - S{\"a}uberlich, Thomas
+  - D'Amore, Mario
+  - Sauberlich, Thomas
   - Weber, Iris
 - title: 'TIR Spectroscopy: Looking for Igneous Rocks on the Surface of Mercury.'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Ferrari, S.
   - Maturilli, A.
   - Carli, C.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Nestola, F.
   - Zorzi, F.
   - Hiesinger, H.
 - title: Unsupervised Classification of Mercury's Surface Spectral and Chemical Characteristics
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Ferrari, S.
   - Maturilli, A.
@@ -2169,13 +2045,11 @@
     with Major Element Compositions'
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Ferrari, S.
   - Maturilli, A.
@@ -2190,16 +2064,14 @@
     see on Mercury — Creating Synthetic Data from MESSENGER Results
   year: 2014
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
-  - S{\"a}uberlich, T.
+  - Sauberlich, T.
   - Walter, I.
   - Peter, G.
   - Ferrari, S.
@@ -2228,14 +2100,12 @@
 - title: A Comparison of the Spectral Properties of the Caloris and Rembrandt Impact Basins
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Head, J. W.
   - Byrne, P. K.
   - Holsclaw, G. M.
@@ -2246,17 +2116,15 @@
     and thermal expansion'
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Ferrari, S.
   - Nestola, F.
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Alvaro, M.
   - Domeneghetti, M.
   - Massironi, M.
@@ -2264,19 +2132,17 @@
 - title: Constraining the Ferrous Iron Content of Silicate Minerals in Mercury's Crust
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Klima, R. L.
   - Izenberg, N. R.
   - Murchie, S.
   - Meyer, H. M.
   - Stockstill-Cahill, K. R.
   - Blewett, D. T.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Denevi, B. W.
   - Ernst, C. M.
   - Helbert, J.
@@ -2287,28 +2153,24 @@
 - title: Emissivity Spectra of Meteoritic Powders mixed with Liquid Formamide (NH2COH) at Different Temperatures
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Raffaele, S.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
   - Helbert, J.
 - title: 'Exploiting the Mercury Surface Reflectance Spectroscopy Dataset from MESSENGER: Making Sense
     of Three Million Spectra'
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Holsclaw, G. M.
   - Izenberg, N. R.
@@ -2318,15 +2180,13 @@
 - title: High-Temperature Spectroscopy of Sulfides and Implications for Hollows on Mercury
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Vaughan, W. M.
   - Head, J. W.
   - Klima, R. L.
@@ -2336,22 +2196,20 @@
   year: 2013
   month: 0
   type: article
-  doi: ''
-  url: ''
+  doi: 10.1016/j.icarus.2013.08.002
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0019103513003400
   venue: Icarus
   authors:
   - D'Amore, M.
   - Maturilli, A.
   - Zinzi, A.
   - Palomba, E.
-  - Helbert, J.}
+  - Helbert, J.
 - title: MERTIS on BepiColombo - Seeing Mercury in a new light
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
-  venue: Proceedings of SPIE - The International Society for Optical Engineering
+  type: conference
+  venue: Proceedings of SPIE
   authors:
   - Helbert, J.
   - Hiesinger, H.
@@ -2361,14 +2219,12 @@
   - Säuberlich, T.
   - Arnold, G.
   - Maturilli, A.
-  - D'Incecco, P.}
+  - D'Incecco, P.
 - title: Observing the surface of Venus after VIRTIS on VEX - New concepts and laboratory work
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
-  venue: Proceedings of SPIE - The International Society for Optical Engineering
+  type: conference
+  venue: Proceedings of SPIE
   authors:
   - Helbert, J.
   - Müller, N.
@@ -2376,22 +2232,20 @@
   - Nadalini, R.
   - Smrekar, S.
   - D'Incecco, P.
-  - D'Amore, M.}
+  - D'Amore, M.
 - title: Simulated MERTIS observation of the Rudaki-Kuiper craters area on Mercury
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Ferrari, S.
   - Bauch, K.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Hiesinger, H.
   - Head, J. W.
   - Holsclaw, G. M.
@@ -2401,15 +2255,13 @@
 - title: Spectral Properties and Geology of Two Impact Craters on Mercury
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, P.
+  - Mario D'Amore
+  - D'Incecco, P.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Head, J. W.
   - Klima, R. L.
@@ -2419,15 +2271,13 @@
 - title: The Northwest Africa 7325 meteorite - a potential spectral analog for Mercury?
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Klima, R. L.
   - Izenberg, N. R.
   - Holsclaw, G. M.
@@ -2436,43 +2286,37 @@
     Materials for Asteroid Surfaces
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Ferrari, S.
 - title: Unsupervised clustering analysis of normalized spectral reflectance data for the Rudaki/Kuiper
     area on Mercury
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Holsclaw, G. M.
   - McClintock, W. E.
   - Solomon, S. C.
 - title: Unsupervised Clustering Analysis of Spectral Data for the Rudaki Area on Mercury
   year: 2013
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Holsclaw, G. M.
   - Izenberg, N. R.
@@ -2484,51 +2328,43 @@
   year: 2013
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Earth and Planetary Science Letters
   authors:
   - Helbert, J.
   - Maturilli, A.
-  - D'Amore, M.}
+  - D'Amore, M.
 - title: An innovative method for emissivity calibration at the Planetary Emissivity Laboratory (PEL)
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2012
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
-  - D{'}Incecco, P.
+  - D'Amore, M.
+  - D'Incecco, P.
 - title: Emissivity and reflectance measurements of 10 meteoritic analogues in the 1 to 100 µm spectral
     range, from PEL
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Geologic and spectral surface properties of outflowed impact melt on Mercury
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2012
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, P.
+  - Mario D'Amore
+  - D'Incecco, P.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Head, J. W.
   - Klima, R. L.
@@ -2537,13 +2373,11 @@
 - title: Global Classification of MESSENGER Spectral Reflectance Data and a Detailed Look at Rudaki Plains
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Head, J. W.
@@ -2557,29 +2391,25 @@
     HiRISE?'
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
   - Roush, T. L.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Kuiper Crater on Mercury — An Opportunity to Study Recent Surface Weathering Trends with MESSENGER
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, P.
+  - Mario D'Amore
+  - D'Incecco, P.
   - Helbert, J.
   - Head, J. W.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Izenberg, N. R.
   - Holsclaw, G. M.
@@ -2587,15 +2417,13 @@
 - title: Making Sense of 2.5 Million Surface Reflectance Spectra of Mercury from MESSENGER
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Domingue, D. L.
   - Izenberg, N. R.
   - McClintock, W. E.
@@ -2603,12 +2431,10 @@
     MESSENGER'
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Vilas, F.
   - Domingue, D. L.
   - Sprague, A. L.
@@ -2616,22 +2442,20 @@
   - Klima, R. L.
   - Jensen, E. A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Stockstill-Cahill, K. R.
   - Solomon, S. C.
 - title: Spectral Reflectance Measurements of Sulfides at the Planetary Emissivity Laboratory — Analogs
     for Hollow-Forming Material on Mercury?
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Vaughan, W. M.
   - Head, J. W.
   - Klima, R. L.
@@ -2641,18 +2465,16 @@
     reflectance data from the first year in orbit
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Izenberg, N. R.
   - Domingue, D. L.
   - Head, J. W.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Maturilli, A.
   - Holsclaw, G. M.
   - McClintock, W. E.
@@ -2661,12 +2483,10 @@
     Telltales
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Izenberg, N. R.
   - Holsclaw, G. M.
   - Domingue, D. L.
@@ -2675,7 +2495,7 @@
   - Blewett, D. T.
   - Kochte, M. C.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Sprague, A. L.
   - Vilas, F.
   - Solomon, S. C.
@@ -2683,52 +2503,44 @@
     Observations at Mercury
   year: 2012
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
   - St. John, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: 'All you can measure at the Planetary Emissivity Laboratory (PEL): the case of quartz 0-25 micron'
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EPSC-DPS Joint Meeting 2011
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: An Overview of the Planetary Emissivity Laboratory (PEL) at DLR in Berlin
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Bridging from MESSENGER to BepiColombo - surface composition from visual and near-infrared observations
     and simulation of thermal infrared data
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EPSC-DPS Joint Meeting 2011
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Sprague, A. L.
   - Izenberg, N. R.
@@ -2741,13 +2553,11 @@
     and Second MESSENGER Flybys
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Domingue, D. L.
@@ -2757,29 +2567,25 @@
     analogues
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EPSC-DPS Joint Meeting 2011
   authors:
-  - Mario D{'}Amore
-  - D{'}Incecco, P.
-  - T{\"o}rm{\"a}nen, T.
+  - Mario D'Amore
+  - D'Incecco, P.
+  - Tormanen, T.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
 - title: High-temperature laboratory measurements in support of a statistical analysis of spectral data
     from MESSENGER
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Izenberg, N. R.
   - Klima, R. L.
@@ -2788,52 +2594,46 @@
   - Sprague, A. L.
   - Vilas, F.
   - Domingue, D. L.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Head, J. W.
   - Gillis-Davis, J. J.
   - Solomon, S. C.
 - title: Search for Absorption Features in Mercury's Ultraviolet and Visible Reflectance Properties
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EPSC-DPS Joint Meeting 2011
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Vilas, F.
   - Domingue, D. L.
   - Jensen, E. A.
   - Sprague, A. L.
   - Izenberg, N. R.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Solomon, S. C.
 - title: Simulating thermal stress features on hot planetary surfaces in vacuum at high temperature facility
     in the PEL laboratory
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Ferrari, S.
   - Helbert, J.
-  - D{'}Incecco, P.
-  - D{'}Amore, M.
+  - D'Incecco, P.
+  - D'Amore, M.
 - title: Surface compositional heterogeneity on Mercury inferred from MESSENGER spectral measurements
   year: 2011
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: EPSC-DPS Joint Meeting 2011
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Sprague, A. L.
@@ -2841,7 +2641,7 @@
   - Holsclaw, G. M.
   - McClintock, W. E.
   - Vilas, F.
-  - D{'}Incecco, P.
+  - D'Incecco, P.
   - Solomon, S. C.
 - title: Effect of atmospheric dust loading on martian albedo measurements
   year: 2010
@@ -2869,27 +2669,23 @@
 - title: All you can measure at the Planetary Emissivity Laboratory (PEL) at DLR, in Berlin
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2010
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Combining High-Temperature Spectroscopy and Principal Component Analysis to Understand Mercury
     Surface Spectra from MESSENGER
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Izenberg, N. R.
   - Holsclaw, G. M.
@@ -2899,13 +2695,11 @@
     spectral observations
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 38th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, Mario
+  - Mario D'Amore
+  - D'Amore, Mario
   - Helbert, Jorn
   - Maturilli, Alessandro
   - Marzo, Giuseppe A.
@@ -2920,73 +2714,61 @@
 - title: 'Dehydration of Phyllosilicates Under Low Temperatures: An Application to Mars'
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Effect of Martian Suspended Dust on Albedo Measurements from the MGS-TES Data
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Zinzi, A.
   - Palomba, E.
   - Rinaldi, G.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Exploring the Mars' surface composition with the PFS instrument, and the BED spectral library
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 38th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, Alessandro
   - Helbert, Jorn
-  - D{'}Amore, Mario
+  - D'Amore, Mario
 - title: High-temperature emission spectroscopy in support of the MERTIS instrument on BepiColombo
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 38th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, Jorn
   - Maturilli, Alessandro
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Hiesinger, Harald
   - Solomon, Sean C.
 - title: High-Temperature Emission Spectroscopy — The Planetary Emissivity Laboratory (PEL) at DLR Berlin
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: 'MERTIS: Understanding Mercury''s surface composition from midinfrared spectroscopy'
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
-  venue: Proceedings of SPIE - The International Society for Optical Engineering
+  type: conference
+  venue: Proceedings of SPIE
   authors:
   - Helbert, J.
   - Hiesinger, H.
@@ -2997,18 +2779,16 @@
   - Knollenberg, J.
   - Lorenz, E.
   - Peter, G.
-  - Arnold, G.E.}
+  - Arnold, G.E.
 - title: Principal component spectral matching of laboratory and MESSENGER observations and compositional
     units on Mercury
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2010
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Izenberg, N. R.
@@ -3022,83 +2802,73 @@
     Emissivity Laboratory (PEL)
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Revisiting the Thermal Infrared Spectral Observations of Phobos
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Zinzi, A.
-  - D{'}Aversa, E.
+  - D'Aversa, E.
   - Maturilli, A.
   - Helbert, J.
 - title: Science requirements for MERTIS on BepiColombo revisited
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2010
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Hiesinger, H.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
-  - S{\"a}uberlich, T.
+  - Sauberlich, T.
   - Paproth, C.
   - Mertis Team
 - title: Simulating airless and/or hot planetary surfaces in the Planetary Emissivity Laboratory (PEL)
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Spectral reflectance library of Mercury analogue materials and the role of viewing geometry in
     analysis of remote TIR emission spectra
   year: 2010
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2010
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Moroz, L. V.
   - Schade, U.
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Rout, S. S.
   - Bischoff, A.
   - Hiesinger, H.
 - title: The Planetary Emissivity Laboratory (PEL) at DLR, Berlin
   year: 2010
   month: 0
-  type: other
+  type: conference
   doi: 10.1109/whispers.2010.5594936
   url: http://dx.doi.org/10.1109/WHISPERS.2010.5594936
-  venue: IEEE
+  venue: IEEE WHISPERS 2010
   authors:
   - Maturilli, Alessandro
   - Helbert, Jorn
@@ -3148,39 +2918,33 @@
 - title: A study of airborne dust behaviour on Mars and its effect on albedo from the MGS-TES data
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2009
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Zinzi, A.
   - Palomba, E.
   - Rinaldi, G.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Berlin Emissivity Database (BED) Archive
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
 - title: Compositional units along the M1 and M2 MASCS ground tracks from prinicipal component and clustering
     analyses
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2009
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Izenberg, N. R.
@@ -3193,14 +2957,12 @@
     of Spectral Observations
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Maturilli, A.
   - Izenberg, N. R.
   - Sprague, A. L.
@@ -3213,13 +2975,11 @@
     spectrometer observations
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Helbert, J.
   - Maturilli, A.
   - Izenberg, N. R.
@@ -3231,52 +2991,44 @@
 - title: Detection of Phyllosilicates on Mars from PFS Observations
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: 'Identification of the Surficial Component from Martian Remote Sensing Infrared Spectra: Application
     to Mars Express PFS Measurements'
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Mercury in a Box -- In the Planetary Emissivity Laboratory (PEL) at DLR Berlin
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Lunar and Planetary Science Conference
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Phyllosilicates detection in Syrtis Major and Mawrth Vallis of Mars from PFS measured spectra
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2009
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Simultaneous observations of the Martian atmosphere by Planetary Fourier Spectrometer on Mars
     Express and Miniature Thermal Emission Spectrometer on Mars Exploration Rover
   year: 2009
@@ -3295,9 +3047,7 @@
 - title: Spacecraft and payload data handling
   year: 2009
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Space Agency, (Special Publication) ESA SP
   authors:
   - Zender, J.
@@ -3331,44 +3081,38 @@
   - Acton, C.
   - Semenov, B.
   - Guinness, E.
-  - Slavney, S.}
+  - Slavney, S.
 - title: Emissivity of Phyllosilicates From the Berlin Emissivity Database (BED) in the [3, 50] Micron
     Spectral Range in Support of Remote Sensed Data Analysis
   year: 2008
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Maturilli, A.
   - Helbert, J.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: 'Mars atmosphere dynamics: seasonal evolution of mean meridional temperature cross section and
     zonal wind derived from PFS-MEX.'
   year: 2008
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2008
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Grassi, D.
   - Formisano, V.
 - title: 'Principal Component Analysis and Target Transformation end-member recovery : application to
     last PFS MEX data.'
   year: 2008
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2008
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Palomba, E.
   - Zinzi, A.
   - Maturilli, A.
@@ -3376,31 +3120,27 @@
 - title: Simultaneous observations of Martian atmosphere by PFS-MEX and Mini-TES-MER
   year: 2008
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2008
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Wolkenberg, P.
   - Grassi, D.
   - Formisano, V.
   - Smith, M. D.
   - Rinaldi, G.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: Turn the heat up - A first look at MESSENGER's near-infrared spectra of Mercury using new high-temperature
     emissivity measurements
   year: 2008
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: AGU Fall Meeting Abstracts
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Helbert, J.
   - Maturilli, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Sprague, A. L.
   - Gillis-Davis, J. J.
   - Izenberg, N. R.
@@ -3425,12 +3165,10 @@
   year: 2007
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Memorie della Societa Astronomica Italiana Supplementi
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Palomba, E.
   - Grassi, D.
   - Maturilli, A.
@@ -3439,15 +3177,13 @@
 - title: 'MATI: An Instrument for the Detection of the Martian Tori'
   year: 2007
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Exploration of Phobos and Deimos
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Palomba, E.
   - Longobardo, A.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Battaglia, R.
   - Della Corte, V.
   - Ferrini, G.
@@ -3455,24 +3191,20 @@
   year: 2007
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Memorie della Societa Astronomica Italiana Supplementi
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Zinzi, A.
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: A statistical approach for dust and water ice spectral features analysis by pfs-mex data.
   year: 2006
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 36th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Palomba, E.
   - Grassi, D.
   - Maturilli, A.
@@ -3481,13 +3213,11 @@
 - title: Extracting the aerosol spectral features on Mars from PFS-MEX data
   year: 2006
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2006
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Palomba, E.
   - Grassi, D.
   - Maturilli, A.
@@ -3496,51 +3226,43 @@
 - title: 'Martian Low albedo regions: views from PFS-MEX long wavelenght channel'
   year: 2006
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2006
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Zinzi, A.
   - Maturilli, A.
   - Formisano, V.
 - title: Monitoring albedo variations on Syrtis Major region of Mars from 1999 to 2004
   year: 2006
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2006
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Zinzi, A.
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
 - title: PFS-MEX nadir observations at 4.3 um in the Mars atmosphere with account for non-LTE emissions
   year: 2006
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: European Planetary Science Congress 2006
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Piccialli, A.
   - Palomba, E.
   - Lopez Valverde, M. A.
   - Gilli, G.
   - Grassi, D.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Formisano, V.
 - title: The planetary fourier spectrometer (PFS) onboard the European Venus Express mission
   year: 2006
   month: 0
   type: article
-  doi: ''
-  url: ''
   venue: Planetary and Space Science
   authors:
   - Formisano, V.
@@ -3592,18 +3314,16 @@
   - Stam, D.
   - Titov, D.
   - Visconti, G.
-  - Zasova, L.}
+  - Zasova, L.
 - title: 'Extraction of planetary surface features from remote sensing infrared spectra: combining factor
     analysis and linear deconvolution algorithm'
   year: 2004
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 35th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
-  - D{'}Amore, M.
+  - Mario D'Amore
+  - D'Amore, M.
   - Maturilli, A.
   - Palomba, E.
   - Colangeli, L.
@@ -3613,15 +3333,13 @@
     onboard the Mars Express mission: first results'
   year: 2004
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 35th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Esposito, F.
   - Palomba, E.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Colangeli, L.
   - Formisano, V.
   - International PFS Team
@@ -3629,29 +3347,25 @@
     mission
   year: 2004
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: 35th COSPAR Scientific Assembly
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Palomba, E.
   - Esposito, F.
-  - D{'}Amore, M.
+  - D'Amore, M.
   - Colangeli, L.
   - Formisano, V.
   - International Pfs Team
 - title: Possible detection of apatite by infrared spectroscopy on Mars
   year: 2004
   month: 0
-  type: article
-  doi: ''
-  url: ''
+  type: conference
   venue: Third European Workshop on Exo-Astrobiology
   authors:
-  - Mario D{'}Amore
+  - Mario D'Amore
   - Palomba, Ernesto
-  - D{'}Amore, Mario
+  - D'Amore, Mario
   - Esposito, Francesca
   - Colangeli, Luigi
   - Zinzi, Angelo
