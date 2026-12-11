@@ -238,6 +238,8 @@ blockquote {
 img {
   display: block;
   max-width: 100%;
+  height: auto;         // keep the aspect ratio when max-width kicks in,
+                        // now that the figures carry width/height attributes
   margin: 0 0 1rem;
   border-radius: 5px;
 }
