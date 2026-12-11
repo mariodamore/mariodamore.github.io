@@ -9,4 +9,4 @@ Worth writing down when the human has them:
 - What makes a repository worth listing in `projects.md` — the curation bar.
 - What the site is for: who reads it, and what they should conclude in 30 seconds.
 
-_Last updated: 2026-12-11 @ (uncommitted)_
+_Last updated: 2026-12-11 @ 05f44ab_

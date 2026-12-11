@@ -25,4 +25,4 @@ work, tell where each paper was published, and find the person behind it.
 - Yearly publication sparkline at build time — completed 2026-12-10
 - Containerised build with podman — completed 2026-12-09
 
-_Last updated: 2026-12-11 @ (uncommitted)_
+_Last updated: 2026-12-11 @ 05f44ab_

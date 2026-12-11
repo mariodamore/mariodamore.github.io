@@ -1,15 +1,9 @@
 # Current Status
 
 ## NOW
-- [ ] Review-round changes sit in the working tree, uncommitted: home-page figures,
-      regenerated publication data (empty `doi`/`url` keys now dropped, so the
-      Publications page no longer renders a dangling `doi:` link), heading
-      hierarchy, CV acronyms and the reformatted selected-publications list
 - [ ] Human review of ADR-001 (venue and type rules now live in `parse_bib.py`)
 
 ## NEXT
-- [ ] Commit the review round, then re-stamp these files against the new HEAD with
-      `python3 .ai/scripts/leansdd-check.py stamp`
 - [ ] Refresh `orcid_all-works.bib` from ORCID and re-run `python3 parse_bib.py`
 - [ ] Decide whether the two *Space Science Reviews* 2020 papers cited in `cv.md`
       should be added to ORCID: they are absent from the export, so the
@@ -28,4 +22,4 @@
   `_site/` because only `exclude:` entries are kept out — Impact: low (harmless,
   but the repo layout is public)
 
-_Last updated: 2026-12-11 @ (uncommitted)_
+_Last updated: 2026-12-11 @ 05f44ab_

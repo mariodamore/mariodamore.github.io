@@ -37,4 +37,4 @@ Human-set: Map threshold, Cap overrides. Agent-written: Setup, Spec version.
 - Setup: done 2026-12-11
 - Spec version: 3
 
-_Last updated: 2026-12-11 @ (uncommitted)_
+_Last updated: 2026-12-11 @ 05f44ab_
