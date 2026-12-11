@@ -242,6 +242,33 @@ img {
   border-radius: 5px;
 }
 
+figure {
+  margin: 0 0 1.5rem;
+}
+
+figcaption {
+  font-size:     .8rem;
+  line-height:   1.35;
+  color:         var(--post-date-color);
+}
+
+// Responsive row of figures (home page)
+.figure-gallery {
+  display:               grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap:                   1.25rem 1.5rem;
+  margin-bottom:         2rem;
+
+  figure {
+    margin-bottom: 0;
+  }
+
+  img {
+    margin-bottom: .45rem;
+    border:        1px solid var(--table-border-color);
+  }
+}
+
 
 //////////////////////
 // Tables
@@ -588,6 +615,12 @@ table {
     &:not([open]) .pub-list {
       display: block !important;
     }
+  }
+
+  // Keep figures whole across page breaks
+  figure,
+  .figure-gallery {
+    break-inside: avoid;
   }
 
   // Keep links readable and show DOIs, which are the useful part on paper
