@@ -40,7 +40,9 @@ normalized to the 0-7 index scale of Unicode block bars. {%- endcomment -%}
 
 <p>
 {{ total }} works, as exported from
-<a href="https://orcid.org/0000-0001-9325-6889">ORCID</a>.
+<a href="https://orcid.org/0000-0001-9325-6889">ORCID</a> (0000-0001-9325-6889);
+citation metrics on
+<a href="https://scholar.google.com/citations?user=7OA-cXkAAAAJ&amp;hl=en">Google Scholar</a>.
 Full bibliography as BibTeX:
 <a href="{{ site.baseurl }}/assets/orcid_all-works.bib" download>orcid_all-works.bib</a>.
 </p>

@@ -74,7 +74,4 @@ around real mission datasets.
 - [Projects](/projects/)
 - [Publications](/publications/)
 - [CV](/cv/)
-- [ORCID](https://orcid.org/0000-0001-9325-6889)
-- [German Aerospace Center (DLR)](https://www.dlr.de/en/wr/)
 - [GitHub profile](https://github.com/mariodamore)
-- [Google Scholar](https://scholar.google.com/citations?user=7OA-cXkAAAAJ&hl=en)
